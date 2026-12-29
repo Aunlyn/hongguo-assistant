@@ -132,51 +132,13 @@
 
 以下为红果短剧助手的实际运行界面。
 
-### 内容浏览
-
 <p align="center">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/%E2%85%A1/1.png" alt="红果电脑版短剧榜单页面">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/%E2%85%A1/2-e.png" alt="红果短剧助手深色主题">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/%E2%85%A1/3.png" alt="红果电脑版短剧推荐页面">
-</p>
-
-### 分类与个人管理
-
-<p align="center">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/%E2%85%A1/4.png" alt="红果短剧分类浏览">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/%E2%85%A1/5.png" alt="红果短剧收藏管理">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.41.08.png" alt="红果短剧预约管理">
-</p>
-
-### 播放器与特色功能
-
-<p align="center">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.41.40.png" alt="红果短剧下载管理界面">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.57.16.png" alt="红果短剧助手设置界面">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.40.58.png" alt="红果短剧播放历史">
-</p>
-
-<p align="center">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.39.12.png" alt="红果电脑版视频播放界面">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2019.49.21.png" alt="红果短剧刷剧模式">
-  <img width="31%" src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/Mac/%E6%88%AA%E5%B1%8F2026-10-15%2020.16.59.png" alt="红果短剧小窗播放模式">
+  <img src="https://raw.githubusercontent.com/Aunlyn/hongguo-assistant/refs/heads/main/image/hgast_screenshots.png"
+       alt="红果短剧助手 Windows 与 macOS 电脑版实机界面展示"
+       width="100%">
 </p>
 
 ---
-
-## 下载与安装 | Download
-
-**红果短剧助手目前提供 Windows 和 macOS 两个平台的桌面版本。**
-
-<p align="center">
-  <a href="https://github.com/Aunlyn/hongguo-assistant/releases">
-    <img height="48" src="https://img.shields.io/badge/Windows%20电脑版-下载最新版-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="下载红果短剧 Windows 电脑版">
-  </a>
-  <br><br>
-  <a href="https://github.com/Aunlyn/hongguo-assistant/releases">
-    <img height="48" src="https://img.shields.io/badge/macOS%20Mac版-下载最新版-333333?style=for-the-badge&logo=apple&logoColor=white" alt="下载红果短剧 macOS 电脑版">
-  </a>
-</p>
 
 **下载步骤：**
 
